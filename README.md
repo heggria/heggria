@@ -7,21 +7,46 @@
 </picture>
 
 <p align="center">
-  I build verifiable agent workflows and tools with a point of view.<br>
-  Agent infrastructure &amp; product engineering at <a href="https://github.com/nexu-io/open-design">OpenDesign</a> · Shanghai
+  <b>Core developer at <a href="https://github.com/nexu-io/open-design">OpenDesign</a></b> · AI-native engineer · Shanghai<br>
+  I ship with a fleet of coding agents — Claude Code, Codex and Antigravity in parallel — and merge on evidence, not trust.
 </p>
 
 <p align="center">
+  <a href="#how-i-work"><b>How I work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#selected-work"><b>Work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://heggria.github.io/writing/"><b>Writing ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#lets-build-something"><b>Collaborate ↗</b></a>
 </p>
 
+## How I work
+
+I don't use AI as a copilot. I run a small organisation of agents and spend my time on the decisions they can't make.
+
+- **A fleet, not an assistant.** Claude Code, Codex and Antigravity work side by side, each in its own git worktree. One brief format and one report format, whichever vendor runs it.
+- **Evidence over trust.** Deterministic checks go first, then a model from a *different* vendor reviews the diff. Every pass becomes a receipt bound to a commit SHA, and a release train merges only green units — so `main` stays green while several agents write to it.
+- **Woken by events, not by me.** Pull requests, CI, reviews, tickets and chat feed a single fact log; rules decide when an agent should pick the work back up. Polling is the job I automate away first.
+- **Memory with a lifecycle.** Every agent on every machine shares one memory, and each note carries a verified date, an expiry and the device it applies to.
+- **Agents run my infrastructure too.** A Mac mini is my personal cloud — push-to-deploy, tunnels, encrypted secrets and external alerts, maintained mostly by agents.
+
+<sub>Scale check: in one 14-day window I ran 640 agent sessions, more than half of them started by other agents. Driving agents by hand tops out around two billion tokens a day for one person — which is why I automate the driving.</sub>
+
 ## Selected work
 
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/opendesign-dark.svg">
+    <img src="assets/opendesign-light.svg" width="100%" alt="01 — OpenDesign. Core developer. Conceptual illustration.">
+  </picture>
+
+**OpenDesign · Core developer**<br>
+The open-source, local-first AI design agent workspace — 110k+ stars on GitHub. I'm one of its core developers on the platform side: sign-in and authorization across web, desktop and mobile, the desktop client, and how coding agents plug into the product.
+
+[Explore OpenDesign ↗](https://github.com/nexu-io/open-design) · [OpenMotion](https://github.com/nexu-io/openmotion) · [OpenGame](https://github.com/nexu-io/opengame)
+
+<br>
+
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/taskflow-dark.svg">
-    <img src="assets/taskflow-light.svg" width="100%" alt="01 — taskflow. Agent workflows. Make the run inspectable.">
+    <img src="assets/taskflow-light.svg" width="100%" alt="02 — taskflow. Agent workflows. Make the run inspectable.">
   </picture>
 
 **taskflow · Creator & maintainer**<br>
@@ -29,31 +54,7 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 
 [Explore the code ↗](https://github.com/heggria/taskflow) · [Read the docs](https://heggria.github.io/taskflow/) · [Try an example](https://github.com/heggria/taskflow/tree/main/examples)
 
-<sub>Published beta · MIT · [CI](https://github.com/heggria/taskflow/actions/workflows/ci.yml) · [Host support & limits](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json)</sub>
-
-<br>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/opendesign-dark.svg">
-    <img src="assets/opendesign-light.svg" width="100%" alt="02 — OpenDesign. At work. Design meets engineering. Conceptual illustration.">
-  </picture>
-
-**OpenDesign · Where I work**<br>
-An open-source, local-first design application. My work sits between agent infrastructure and full-stack product engineering.
-
-[Explore OpenDesign ↗](https://github.com/nexu-io/open-design)
-
-<br>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/selffield-dark.svg">
-    <img src="assets/selffield-light.svg" width="100%" alt="03 — SelfField. Personal experiment. A mirror, without the labels. Conceptual illustration.">
-  </picture>
-
-**SelfField · Personal experiment**<br>
-A personal mirror built around evidence and tension, without personality labels.
-
-[Open the experiment ↗](https://heggria.github.io/selffield/) · [Source](https://github.com/heggria/selffield)
+<sub>v1.0 · MIT · [CI](https://github.com/heggria/taskflow/actions/workflows/ci.yml) · [Host support & limits](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json)</sub>
 
 ## Fresh from the workbench
 
@@ -111,9 +112,8 @@ Getting something to run once is only the beginning. I want the next person — 
 - [Work should outlive chat](https://heggria.github.io/writing/work-should-outlive-chat/)
 - [Trust comes from boundaries](https://heggria.github.io/writing/trust-comes-from-boundaries/)
 - [Small tools, sharp edges](https://heggria.github.io/writing/small-tools-sharp-edges/)
-- [home-compass](https://github.com/heggria/home-compass) — housing scorecards built around real-life constraints.
 - **Hermit** — my private, personal daily driver for governed long-running work.
-- **cli-lab** — private CLI experiments; the public standalone predecessors are archived snapshots.
+- **cli-lab** — private CLI experiments.
 
 [Personal site](https://heggria.github.io/) · [Bilibili](https://space.bilibili.com/20296120)
 

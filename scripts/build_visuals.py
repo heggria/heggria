@@ -84,7 +84,7 @@ for theme,p in PALETTES.items():
     b+=text(568,686,'ANIMATED SCHEMATIC',12,'mono muted','text-anchor="end"')
     (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,'Heggria — Work that outlives the chat. Workflow schematic.',b,p,True))
 
-    for name,number,label,subtitle in [('taskflow','01','taskflow','AGENT WORKFLOWS'),('opendesign','02','OpenDesign','AT WORK'),('selffield','03','SelfField','PERSONAL EXPERIMENT')]:
+    for name,number,label,subtitle in [('opendesign','01','OpenDesign','CORE DEVELOPER'),('taskflow','02','taskflow','AGENT WORKFLOWS')]:
         b=f'<rect x="460" y="0" width="540" height="210" fill="url(#dots)"/>'
         b+=text(32,40,number+' / '+subtitle,12,'mono muted','letter-spacing="1.5"')
         b+=text(30,110,label,50,'','font-weight="600" letter-spacing="-2"')
@@ -95,17 +95,11 @@ for theme,p in PALETTES.items():
                 b+=f'<rect x="628" y="{y-13}" width="40" height="26" rx="7" fill="{p["panel"]}" stroke="{p["purple"]}"/>'
             b+=f'<circle cx="536" cy="105" r="12" fill="{p["purple"]}"/><rect x="738" y="89" width="32" height="32" rx="5" transform="rotate(45 754 105)" fill="{p["panel"]}" stroke="{p["amber"]}" stroke-width="2"/><path d="M784 105H848" stroke="{p["line"]}" stroke-width="2" stroke-dasharray="5 5"/><circle cx="864" cy="105" r="12" fill="none" stroke="{p["line"]}" stroke-width="2"/>'
         elif name=='opendesign':
-            b+=text(32,160,'Design meets engineering.',18,'muted')
+            b+=text(32,160,'Core developer. 110k+ stars.',18,'muted')
             for x,y,w,h in [(552,37,150,127),(706,59,143,99)]:
                 b+=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{p["panel"]}" stroke="{p["line"]}"/>'
             b+=f'<rect x="572" y="58" width="111" height="68" rx="7" fill="{p["purple"]}" opacity=".15"/><circle cx="646" cy="92" r="21" fill="{p["rose"]}" opacity=".7"/><path d="M571 145H656M724 81H812M724 100H792M724 134H764" stroke="{p["muted"]}" stroke-width="5" stroke-linecap="round"/>'
             b+=f'<rect x="551" y="36" width="153" height="130" rx="0" fill="none" stroke="{p["purple"]}" stroke-dasharray="4 5"/>'
             for x,y in [(551,36),(704,36),(551,166),(704,166)]:b+=f'<rect x="{x-3}" y="{y-3}" width="6" height="6" fill="{p["purple"]}"/>'
-        else:
-            b+=text(32,160,'A mirror, without the labels.',18,'muted')
-            for rad in [26,49,74]:b+=f'<circle cx="722" cy="105" r="{rad}" fill="none" stroke="{p["line"]}"/>'
-            b+=f'<path d="M722 31L778 75L764 144L684 158L662 86Z" fill="{p["purple"]}" fill-opacity=".11" stroke="{p["purple"]}" stroke-width="2"/>'
-            for x,y in [(722,31),(778,75),(764,144),(684,158),(662,86)]:b+=f'<circle cx="{x}" cy="{y}" r="4" fill="{p["rose"]}"/>'
-            b+=f'<circle cx="722" cy="105" r="7" fill="{p["purple"]}"/>'
         (OUT/f'{name}-{theme}.svg').write_text(svg(940,210,f'{label} — {subtitle}. Conceptual illustration.',b,p))
-print('Built 10 SVG assets (desktop/mobile hero + three project illustrations, light/dark).')
+print('Built 10 SVG assets (desktop/mobile hero + two project illustrations, light/dark).')
