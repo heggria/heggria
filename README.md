@@ -38,7 +38,7 @@ I don't use AI as a copilot. I run a small organisation of agents and spend my t
   </picture>
 
 **OpenDesign · Core developer**<br>
-The open-source, local-first AI design agent workspace — 110k+ stars on GitHub. I'm one of its core developers on the platform side: sign-in and authorization across web, desktop and mobile, the desktop client, and how coding agents plug into the product.
+The open-source, local-first AI design agent workspace — 110k+ stars on GitHub. I'm one of its core developers.
 
 [Explore OpenDesign ↗](https://github.com/nexu-io/open-design) · [OpenMotion](https://github.com/nexu-io/openmotion) · [OpenGame](https://github.com/nexu-io/opengame)
 
