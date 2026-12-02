@@ -16,6 +16,7 @@
   <a href="#how-i-work"><b>How I work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#selected-work"><b>Work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://heggria.github.io/writing/"><b>Writing ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="https://x.com/heggriabu"><b>X ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#outside-of-work"><b>Life ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#say-hi"><b>Say hi ↗</b></a>
 </p>
@@ -28,7 +29,7 @@ I hand most of the coding to agents and keep the decisions for myself. Roughly h
 - Automated checks run first. Then a model from a different vendor reviews the diff, and only reviewed changes get merged, so `main` stays green.
 - Pull requests, CI, reviews, tickets and chat go into one log. Simple rules decide when an agent should pick a task back up.
 - All agents on all my machines share one set of notes. Each note records when it was last checked, when it expires, and which machine it applies to.
-- A Mac mini at home runs my deploys, tunnels, secrets and alerts. The agents do most of the upkeep.
+- A Mac mini at home runs my automated deploys, checks and alerts. The agents do most of the upkeep.
 
 <sub>In one 14-day stretch I ran 640 agent sessions. More than half were started by other agents.</sub>
 
@@ -60,7 +61,7 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 
 ## Fresh from the workbench
 
-<sub>Recent public releases and writing. Dates show publication, not profile refreshes. Writing is in Chinese.</sub>
+<sub>Recent public releases and writing. Dates show publication, not profile refreshes. Older notes are in Chinese.</sub>
 
 **Releases**
 <!-- releases:start -->
@@ -86,9 +87,9 @@ I grew up in Shenzhen, spent a few years in Beijing, and now call Shanghai home.
 
 ## Say hi
 
-If you also work with coding agents, or just want to say hi, send me an email or open an issue.
+If you also work with coding agents, or just want to say hi, reach out on X, send an email, or open an issue.
 
-[Start with an issue](https://github.com/heggria/taskflow/issues) · [Contribution guide](https://github.com/heggria/taskflow/blob/main/CONTRIBUTING.md) · [Email](mailto:bshengtao@gmail.com)
+[X (@heggriabu)](https://x.com/heggriabu) · [Personal site](https://heggria.github.io/) · [Start with an issue](https://github.com/heggria/taskflow/issues) · [Contribution guide](https://github.com/heggria/taskflow/blob/main/CONTRIBUTING.md) · [Email](mailto:bshengtao@gmail.com)
 
 <details>
 <summary><b>Under the hood: a real run and its limits</b></summary>
@@ -118,10 +119,10 @@ The published Trusted Effects beta describes declared filesystem effects and led
 - [Leave notes you can pick up after the chat](https://heggria.github.io/writing/work-should-outlive-chat/)
 - [Approvals should say more than "continue?"](https://heggria.github.io/writing/trust-comes-from-boundaries/)
 - [Keep small tools small](https://heggria.github.io/writing/small-tools-sharp-edges/)
-- **Hermit** — a private tool I use every day for long-running tasks.
-- **cli-lab** — private CLI experiments.
+- **Hermit**: an earlier private tool for long-running agent tasks.
+- **cli-lab**: private CLI experiments.
 
-[Personal site](https://heggria.github.io/) · [Bilibili](https://space.bilibili.com/20296120)
+[Personal site](https://heggria.github.io/) · [X (@heggriabu)](https://x.com/heggriabu) · [Bilibili](https://space.bilibili.com/20296120)
 
 </details>
 
