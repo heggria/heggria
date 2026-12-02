@@ -3,32 +3,34 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Heggria — Work that outlives the chat. An animated workflow schematic: branch, verify, hold, replay.">
+  <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Heggria. I write code with my AI teammates. An animated schematic: a change branches, pauses at a check, and can be replayed.">
 </picture>
 
 <p align="center">
-  <b>Core developer at <a href="https://github.com/nexu-io/open-design">OpenDesign</a></b> · AI-native engineer · Shanghai<br>
-  I ship with a fleet of coding agents — Claude Code, Codex and Antigravity in parallel — and merge on evidence, not trust.
+  I live in Shanghai and I'm one of the core developers of <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>.<br>
+  Most days I work alongside a few AI teammates — Claude Code, Codex and Antigravity.<br>
+  They write the code and check each other's work. I make the calls, and I catch what slips through.
 </p>
 
 <p align="center">
   <a href="#how-i-work"><b>How I work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#selected-work"><b>Work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://heggria.github.io/writing/"><b>Writing ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#lets-build-something"><b>Collaborate ↗</b></a>
+  <a href="#outside-of-work"><b>Life ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="#say-hi"><b>Say hi ↗</b></a>
 </p>
 
 ## How I work
 
-I don't use AI as a copilot. I run a small organisation of agents and spend my time on the decisions they can't make.
+My AI teammates aren't autocomplete to me — they're colleagues. Each one gets a clear brief and its own desk, and I spend my time on the decisions they can't make.
 
-- **A fleet, not an assistant.** Claude Code, Codex and Antigravity work side by side, each in its own git worktree. One brief format and one report format, whichever vendor runs it.
-- **Evidence over trust.** Deterministic checks go first, then a model from a *different* vendor reviews the diff. Every pass becomes a receipt bound to a commit SHA, and a release train merges only green units — so `main` stays green while several agents write to it.
-- **Woken by events, not by me.** Pull requests, CI, reviews, tickets and chat feed a single fact log; rules decide when an agent should pick the work back up. Polling is the job I automate away first.
-- **Memory with a lifecycle.** Every agent on every machine shares one memory, and each note carries a verified date, an expiry and the device it applies to.
-- **Agents run my infrastructure too.** A Mac mini is my personal cloud — push-to-deploy, tunnels, encrypted secrets and external alerts, maintained mostly by agents.
+- **Everyone gets their own desk.** Claude Code, Codex and Antigravity work side by side, each in its own git worktree. Same brief format, same report format, whoever picks up the job.
+- **We check each other.** Automated checks go first, then a teammate from a *different* vendor reviews the diff. A passing review is recorded against the commit, and only reviewed work gets merged — so `main` stays green even with several of us writing to it.
+- **They come find me when something happens.** Pull requests, CI, reviews, tickets and chat all land in one log, and simple rules decide when someone should pick the work back up. Nobody sits there refreshing a page.
+- **We share one memory.** Every teammate on every machine reads the same notes, and each note says when it was last checked, when it expires and which machine it's true on.
+- **They help look after the house, too.** A Mac mini at home is my little personal cloud — deploys, tunnels, secrets and alerts, mostly kept running by the agents.
 
-<sub>Scale check: in one 14-day window I ran 640 agent sessions, more than half of them started by other agents. Driving agents by hand tops out around two billion tokens a day for one person — which is why I automate the driving.</sub>
+<sub>For a sense of scale: in one 14-day stretch we ran 640 agent sessions, and more than half were started by other agents. Steering them all by hand doesn't scale for one person — so I keep teaching them to steer themselves.</sub>
 
 ## Selected work
 
@@ -74,9 +76,17 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 
 [All releases](https://github.com/heggria/taskflow/releases) · [All writing](https://heggria.github.io/writing/) · [RSS](https://heggria.github.io/rss.xml)
 
-## Let's build something
+## Outside of work
 
-Interested in **agent orchestration, incremental computation, or making runs auditable**? Bring a reproducible workflow, a host integration fix, or a small example we can ship together.
+I grew up in Shenzhen, spent a few years in Beijing, and now call Shanghai home. I've always wanted to see more of the world.
+
+- **Road trips.** My favourite way to travel is to get in the car and drive somewhere I've never been.
+- **In my headphones.** Mostly English songs.
+- **The avatar.** It's the protagonist of a galgame I used to love.
+
+## Say hi
+
+If you're into **AI teammates, agent workflows, or making their work easy to check**, I'd love to hear from you. An issue, a reproducible workflow, a small example we could ship together — or just an email to say hello.
 
 [Start with an issue](https://github.com/heggria/taskflow/issues) · [Contribution guide](https://github.com/heggria/taskflow/blob/main/CONTRIBUTING.md) · [Email](mailto:bshengtao@gmail.com)
 
@@ -121,4 +131,4 @@ Getting something to run once is only the beginning. I want the next person — 
 
 ---
 
-<p align="center"><sub>Made to be understood. Built to be revisited.<br>Original SVG studies · light / dark · reduced-motion aware</sub></p>
+<p align="center"><sub>Thanks for stopping by.<br>Original SVG artwork · light / dark · reduced-motion aware</sub></p>

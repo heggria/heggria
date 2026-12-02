@@ -5,8 +5,9 @@ from html import escape
 
 OUT = Path(__file__).resolve().parents[1] / 'assets'
 PALETTES = {
-    'dark': dict(bg='#111119', panel='#191923', ink='#f5f1ff', muted='#b0a8c2', line='#393345', purple='#bfa3ff', rose='#e7a5c6', mint='#9cd9c5', amber='#f0c58d'),
-    'light': dict(bg='#f5f2fa', panel='#ffffff', ink='#30263f', muted='#70617e', line='#d6cde1', purple='#7650ad', rose='#a4517d', mint='#367b66', amber='#966522'),
+    # Same warm palette as heggria.github.io: lamplight by night, paper by day.
+    'dark': dict(bg='#16120f', panel='#201a15', ink='#f2e9dc', muted='#a69684', line='#3a2e25', purple='#f2a65a', rose='#ff8a6b', mint='#8fd3e8', amber='#f6cf7a'),
+    'light': dict(bg='#f7f2e9', panel='#fffaf2', ink='#2b241e', muted='#7c6f62', line='#e2d7c5', purple='#c4572a', rose='#cf3b2b', mint='#2f8aa3', amber='#b7791f'),
 }
 
 def svg(w, h, title, body, p, animated=False):
@@ -28,7 +29,7 @@ def svg(w, h, title, body, p, animated=False):
 <radialGradient id="glow"><stop stop-color="{p['purple']}" stop-opacity=".19"/><stop offset="1" stop-color="{p['purple']}" stop-opacity="0"/></radialGradient>
 <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="{p['muted']}" opacity=".2"/></pattern>
 </defs>
-<style>text{{font-family:Arial,Helvetica,sans-serif;fill:{p['ink']}}}.mono{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}.muted{{fill:{p['muted']}}}{motion}</style>
+<style>text{{font-family:Arial,Helvetica,sans-serif;fill:{p['ink']}}}.serif{{font-family:Georgia,'Times New Roman',serif}}.hi{{fill:{p['purple']}}}.mono{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}.muted{{fill:{p['muted']}}}{motion}</style>
 <rect width="{w}" height="{h}" rx="24" fill="{p['bg']}"/>
 {body}
 </svg>\n'''
@@ -61,33 +62,33 @@ def graph(p, mobile=False):
 
 for theme,p in PALETTES.items():
     b='<rect x="620" y="20" width="560" height="430" fill="url(#dots)"/>'
-    b+=text(48,51,'H / PERSONAL LAB',14,'mono muted','letter-spacing="2"')
-    b+=text(1152,51,'SHANGHAI · OPEN SOURCE',12,'mono muted','text-anchor="end" letter-spacing="1"')
-    b+=text(46,155,'HEGGRIA',82,'','font-weight="750" letter-spacing="-5"')
-    b+=text(50,228,'Work that',40,'','font-weight="400" letter-spacing="-1.5"')
-    b+=text(50,277,'outlives the chat.',40,'','font-weight="400" letter-spacing="-1.5"')
-    b+=text(51,325,'Agent systems. Thoughtful tools.',17,'muted')
+    b+=text(48,51,'HI THERE',14,'mono muted','letter-spacing="2"')
+    b+=text(1152,51,'SHENZHEN → BEIJING → SHANGHAI',12,'mono muted','text-anchor="end" letter-spacing="1"')
+    b+=text(46,150,"I'm Heggria.",68,'serif','letter-spacing="-2"')
+    b+=text(50,226,'I write code with',40,'serif hi','letter-spacing="-1"')
+    b+=text(50,275,'my AI teammates.',40,'serif hi','letter-spacing="-1"')
+    b+=text(51,325,'Shanghai · core developer at OpenDesign',17,'muted')
     b+=f'<g transform="translate(654 42)">{graph(p)}</g>'
     b+=f'<path d="M48 400H1152" stroke="{p["line"]}"/>'
     b+=f'<circle cx="55" cy="437" r="4" fill="{p["purple"]}"/>'
-    b+=text(70,442,'BUILD / VERIFY / REPLAY',12,'mono muted','letter-spacing="1"')
-    b+=text(1152,442,'WORKFLOW STUDY 001 · ANIMATED SCHEMATIC',11,'mono muted','text-anchor="end"')
-    (OUT/f'hero-{theme}.svg').write_text(svg(1200,480,'Heggria — Work that outlives the chat. A workflow branches, pauses at verification, and replays its trace.',b,p,True))
+    b+=text(70,442,'THEY WRITE · THEY CHECK EACH OTHER · I MAKE THE CALL',12,'mono muted','letter-spacing="1"')
+    b+=text(1152,442,'HOW A CHANGE GETS MADE · SCHEMATIC',11,'mono muted','text-anchor="end"')
+    (OUT/f'hero-{theme}.svg').write_text(svg(1200,480,"Hi, I'm Heggria. I write code with my AI teammates. A change branches, pauses at a check, and can be replayed.",b,p,True))
     b='<rect x="20" y="235" width="560" height="390" fill="url(#dots)"/>'
-    b+=text(32,44,'H / PERSONAL LAB',15,'mono muted','letter-spacing="2"')
-    b+=text(28,133,'HEGGRIA',81,'','font-weight="750" letter-spacing="-4"')
-    b+=text(32,187,'Work that outlives the chat.',26,'','letter-spacing="-.8"')
-    b+=text(32,220,'Agent systems. Thoughtful tools.',18,'muted')
+    b+=text(32,44,'HI THERE',15,'mono muted','letter-spacing="2"')
+    b+=text(28,118,"I'm Heggria.",60,'serif','letter-spacing="-2"')
+    b+=text(32,172,'I write code with my AI teammates.',26,'serif hi','letter-spacing="-.5"')
+    b+=text(32,212,'Shanghai · core developer at OpenDesign',18,'muted')
     b+=f'<g transform="translate(46 253) scale(1.08)">{graph(p,True)}</g>'
     b+=f'<path d="M32 653H568" stroke="{p["line"]}"/>'
-    b+=text(32,686,'WORKFLOW STUDY 001',13,'mono muted','letter-spacing="1"')
-    b+=text(568,686,'ANIMATED SCHEMATIC',12,'mono muted','text-anchor="end"')
-    (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,'Heggria — Work that outlives the chat. Workflow schematic.',b,p,True))
+    b+=text(32,686,'SHENZHEN → BEIJING → SHANGHAI',13,'mono muted','letter-spacing="1"')
+    b+=text(568,686,'SCHEMATIC',12,'mono muted','text-anchor="end"')
+    (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,"Hi, I'm Heggria. I write code with my AI teammates. Schematic of how a change gets made.",b,p,True))
 
     for name,number,label,subtitle in [('opendesign','01','OpenDesign','CORE DEVELOPER'),('taskflow','02','taskflow','AGENT WORKFLOWS')]:
         b=f'<rect x="460" y="0" width="540" height="210" fill="url(#dots)"/>'
         b+=text(32,40,number+' / '+subtitle,12,'mono muted','letter-spacing="1.5"')
-        b+=text(30,110,label,50,'','font-weight="600" letter-spacing="-2"')
+        b+=text(30,110,label,50,'serif','letter-spacing="-1.5"')
         if name=='taskflow':
             b+=text(32,160,'Make the run inspectable.',18,'muted')
             for y in [55,105,155]:
