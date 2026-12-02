@@ -115,9 +115,9 @@ The published Trusted Effects beta describes declared filesystem effects and led
 <details>
 <summary><b>Notes, side projects &amp; why I build this way</b></summary>
 
-- [Work should outlive chat](https://heggria.github.io/writing/work-should-outlive-chat/)
-- [Trust comes from boundaries](https://heggria.github.io/writing/trust-comes-from-boundaries/)
-- [Small tools, sharp edges](https://heggria.github.io/writing/small-tools-sharp-edges/)
+- [Leave notes you can pick up after the chat](https://heggria.github.io/writing/work-should-outlive-chat/)
+- [Approvals should say more than "continue?"](https://heggria.github.io/writing/trust-comes-from-boundaries/)
+- [Keep small tools small](https://heggria.github.io/writing/small-tools-sharp-edges/)
 - **Hermit** — a private tool I use every day for long-running tasks.
 - **cli-lab** — private CLI experiments.
 
