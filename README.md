@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://heggria.github.io/"><b>Site ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#how-i-work"><b>How I work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#selected-work"><b>Work ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://heggria.github.io/writing/"><b>Writing ↗</b></a> &nbsp;&nbsp; / &nbsp;&nbsp;
@@ -31,7 +32,7 @@ I hand most of the coding to agents and keep the decisions for myself. Roughly h
 - All agents on all my machines share one set of notes. Each note records when it was last checked, when it expires, and which machine it applies to.
 - A Mac mini at home runs my automated deploys, checks and alerts. The agents do most of the upkeep.
 
-<sub>In one 14-day stretch I ran 640 agent sessions. More than half were started by other agents.</sub>
+<sub>Across 257 cross-vendor reviews on personal repositories, 58% of changes were blocked on the first pass and 83% of findings were real issues fixed before merge (<a href="https://heggria.github.io/writing/cross-vendor-blind-code-review/">full write-up</a>).</sub>
 
 ## Selected work
 
@@ -81,7 +82,7 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 
 I grew up in Shenzhen, spent a few years in Beijing, and now call Shanghai home. I've always wanted to see more of the world.
 
-- **Road trips.** My favourite way to travel is to get in the car and drive somewhere I've never been.
+- **Road trips.** My favorite way to travel is to get in the car and drive somewhere I've never been.
 - **In my headphones.** Mostly English songs.
 - **The avatar.** It's the protagonist of a galgame I used to love.
 
@@ -109,18 +110,19 @@ The header is an animated schematic. This is a recorded Pi run from my existing 
 
 The verification gate stopped downstream work. The trace explains why.
 
-The published Trusted Effects beta describes declared filesystem effects and ledger-backed explanations. **Beta, not GA or an OS sandbox.** Adapter availability is separate from verified host enforcement: read the [support baseline](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json) and [security boundaries](https://github.com/heggria/taskflow#security-boundaries-we-state-plainly).
+taskflow v1.0 ships declared filesystem effects and ledger-backed explanations across six agent hosts. **Path checks are not an OS sandbox.** Adapter availability is separate from verified host enforcement: read the [support baseline](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json) and [security boundaries](https://github.com/heggria/taskflow#security-boundaries-we-state-plainly).
 
 </details>
 
 <details>
-<summary><b>Notes, side projects &amp; why I build this way</b></summary>
+<summary><b>Notes &amp; why I build this way</b></summary>
 
+- [58% first-pass rejections, 83% real bugs: cross-vendor blind code review in practice](https://heggria.github.io/writing/cross-vendor-blind-code-review/)
+- [Why I retired my own agent memory daemon after 9 days](https://heggria.github.io/writing/retiring-agent-memory-daemon/)
+- [Why regex lint wasn't enough for an AI-drafted blog](https://heggria.github.io/writing/why-regex-lint-wasnt-enough/)
 - [Leave notes you can pick up after the chat](https://heggria.github.io/writing/work-should-outlive-chat/)
 - [Approvals should say more than "continue?"](https://heggria.github.io/writing/trust-comes-from-boundaries/)
 - [Keep small tools small](https://heggria.github.io/writing/small-tools-sharp-edges/)
-- **Hermit**: an earlier private tool for long-running agent tasks.
-- **cli-lab**: private CLI experiments.
 
 [Personal site](https://heggria.github.io/) · [X (@heggriabu)](https://x.com/heggriabu) · [Bilibili](https://space.bilibili.com/20296120)
 
