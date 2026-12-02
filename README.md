@@ -8,8 +8,8 @@
 
 <p align="center">
   I live in Shanghai and I'm one of the core developers of <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>.<br>
-  Most days I work alongside a few AI teammates — Claude Code, Codex and Antigravity.<br>
-  They write the code and check each other's work. I make the calls, and I catch what slips through.
+  These days I write most of my code together with a few AI agents: Claude Code, Codex and Antigravity.<br>
+  They write and review each other's changes. I decide what ships, and fix what they miss.
 </p>
 
 <p align="center">
@@ -22,15 +22,15 @@
 
 ## How I work
 
-My AI teammates aren't autocomplete to me — they're colleagues. Each one gets a clear brief and its own desk, and I spend my time on the decisions they can't make.
+I hand most of the coding to agents and keep the decisions for myself. Roughly how it works:
 
-- **Everyone gets their own desk.** Claude Code, Codex and Antigravity work side by side, each in its own git worktree. Same brief format, same report format, whoever picks up the job.
-- **We check each other.** Automated checks go first, then a teammate from a *different* vendor reviews the diff. A passing review is recorded against the commit, and only reviewed work gets merged — so `main` stays green even with several of us writing to it.
-- **They come find me when something happens.** Pull requests, CI, reviews, tickets and chat all land in one log, and simple rules decide when someone should pick the work back up. Nobody sits there refreshing a page.
-- **We share one memory.** Every teammate on every machine reads the same notes, and each note says when it was last checked, when it expires and which machine it's true on.
-- **They help look after the house, too.** A Mac mini at home is my little personal cloud — deploys, tunnels, secrets and alerts, mostly kept running by the agents.
+- Each task gets its own git worktree, so several agents can work at once. They all get the same brief format and write the same report format.
+- Automated checks run first. Then a model from a different vendor reviews the diff, and only reviewed changes get merged, so `main` stays green.
+- Pull requests, CI, reviews, tickets and chat go into one log. Simple rules decide when an agent should pick a task back up.
+- All agents on all my machines share one set of notes. Each note records when it was last checked, when it expires, and which machine it applies to.
+- A Mac mini at home runs my deploys, tunnels, secrets and alerts. The agents do most of the upkeep.
 
-<sub>For a sense of scale: in one 14-day stretch we ran 640 agent sessions, and more than half were started by other agents. Steering them all by hand doesn't scale for one person — so I keep teaching them to steer themselves.</sub>
+<sub>In one 14-day stretch I ran 640 agent sessions. More than half were started by other agents.</sub>
 
 ## Selected work
 
@@ -40,7 +40,7 @@ My AI teammates aren't autocomplete to me — they're colleagues. Each one gets 
   </picture>
 
 **OpenDesign · Core developer**<br>
-The open-source, local-first AI design agent workspace — 110k+ stars on GitHub. I'm one of its core developers.
+An open-source, local-first AI design workspace with 110k+ stars on GitHub. I'm one of its core developers.
 
 [Explore OpenDesign ↗](https://github.com/nexu-io/open-design) · [OpenMotion](https://github.com/nexu-io/openmotion) · [OpenGame](https://github.com/nexu-io/opengame)
 
@@ -86,12 +86,12 @@ I grew up in Shenzhen, spent a few years in Beijing, and now call Shanghai home.
 
 ## Say hi
 
-If you're into **AI teammates, agent workflows, or making their work easy to check**, I'd love to hear from you. An issue, a reproducible workflow, a small example we could ship together — or just an email to say hello.
+If you also work with coding agents, or just want to say hi, send me an email or open an issue.
 
 [Start with an issue](https://github.com/heggria/taskflow/issues) · [Contribution guide](https://github.com/heggria/taskflow/blob/main/CONTRIBUTING.md) · [Email](mailto:bshengtao@gmail.com)
 
 <details>
-<summary><b>Under the hood — a real run &amp; honest boundaries</b></summary>
+<summary><b>Under the hood: a real run and its limits</b></summary>
 
 The header is an animated schematic. This is a recorded Pi run from my existing profile:
 
@@ -115,14 +115,10 @@ The published Trusted Effects beta describes declared filesystem effects and led
 <details>
 <summary><b>Notes, side projects &amp; why I build this way</b></summary>
 
-Getting something to run once is only the beginning. I want the next person — including future me — to understand what happened and make the next run cheaper.
-
-**Evidence outlives confidence. Constraints give a tool its character.**
-
 - [Work should outlive chat](https://heggria.github.io/writing/work-should-outlive-chat/)
 - [Trust comes from boundaries](https://heggria.github.io/writing/trust-comes-from-boundaries/)
 - [Small tools, sharp edges](https://heggria.github.io/writing/small-tools-sharp-edges/)
-- **Hermit** — my private, personal daily driver for governed long-running work.
+- **Hermit** — a private tool I use every day for long-running tasks.
 - **cli-lab** — private CLI experiments.
 
 [Personal site](https://heggria.github.io/) · [Bilibili](https://space.bilibili.com/20296120)
