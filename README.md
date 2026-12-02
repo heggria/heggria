@@ -72,7 +72,7 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 **Writing**
 <!-- writing:start -->
 - `2026-12-02` [Give your agent a read-only path before server access (中文)](https://heggria.github.io/writing/read-only-diag-channel-for-agents/)
-- `2026-10-10` [Where value settles in AI infrastructure and workflows (中文)](https://heggria.github.io/writing/ai-competition-what-is-valuable/)
+- `2026-12-02` [58% first-pass rejections, 83% real bugs: cross-vendor blind code review in practice](https://heggria.github.io/writing/cross-vendor-blind-code-review/)
 <!-- writing:end -->
 
 [All releases](https://github.com/heggria/taskflow/releases) · [All writing](https://heggria.github.io/writing/) · [RSS](https://heggria.github.io/rss.xml)
