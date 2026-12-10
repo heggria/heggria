@@ -7,7 +7,7 @@
 </picture>
 
 <p align="center">
-  I live in Shanghai and I'm one of the core developers of <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>.<br>
+  I'm based in Silicon Valley, CA, and I'm one of the core developers of <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>.<br>
   These days I write most of my code together with a few AI agents: Claude Code, Codex and Antigravity.<br>
   They write and review each other's changes. I decide what ships, and fix what they miss.
 </p>
@@ -80,7 +80,7 @@ Declarative workflows for coding agents. Verify the graph, inspect what happened
 
 ## Outside of work
 
-I grew up in Shenzhen, spent a few years in Beijing, and now call Shanghai home. I've always wanted to see more of the world.
+I grew up in Shenzhen, spent a few years in Beijing, then Shanghai, and now call Silicon Valley home. I've always wanted to see more of the world.
 
 - **Road trips.** My favorite way to travel is to get in the car and drive somewhere I've never been.
 - **In my headphones.** Mostly English songs.

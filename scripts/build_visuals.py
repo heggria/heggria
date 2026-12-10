@@ -63,11 +63,11 @@ def graph(p, mobile=False):
 for theme,p in PALETTES.items():
     b='<rect x="620" y="20" width="560" height="430" fill="url(#dots)"/>'
     b+=text(48,51,'HI THERE',14,'mono muted','letter-spacing="2"')
-    b+=text(1152,51,'SHENZHEN → BEIJING → SHANGHAI',12,'mono muted','text-anchor="end" letter-spacing="1"')
+    b+=text(1152,51,'SHENZHEN → BEIJING → SHANGHAI → SILICON VALLEY',12,'mono muted','text-anchor="end" letter-spacing="1"')
     b+=text(46,150,"I'm Heggria.",68,'serif','letter-spacing="-2"')
     b+=text(50,226,'I write code with',40,'serif hi','letter-spacing="-1"')
     b+=text(50,275,'my AI teammates.',40,'serif hi','letter-spacing="-1"')
-    b+=text(51,325,'Shanghai · core developer at OpenDesign',17,'muted')
+    b+=text(51,325,'Silicon Valley · core developer at OpenDesign',17,'muted')
     b+=f'<g transform="translate(654 42)">{graph(p)}</g>'
     b+=f'<path d="M48 400H1152" stroke="{p["line"]}"/>'
     b+=f'<circle cx="55" cy="437" r="4" fill="{p["purple"]}"/>'
@@ -78,10 +78,10 @@ for theme,p in PALETTES.items():
     b+=text(32,44,'HI THERE',15,'mono muted','letter-spacing="2"')
     b+=text(28,118,"I'm Heggria.",60,'serif','letter-spacing="-2"')
     b+=text(32,172,'I write code with my AI teammates.',26,'serif hi','letter-spacing="-.5"')
-    b+=text(32,212,'Shanghai · core developer at OpenDesign',18,'muted')
+    b+=text(32,212,'Silicon Valley · core developer at OpenDesign',18,'muted')
     b+=f'<g transform="translate(46 253) scale(1.08)">{graph(p,True)}</g>'
     b+=f'<path d="M32 653H568" stroke="{p["line"]}"/>'
-    b+=text(32,686,'SHENZHEN → BEIJING → SHANGHAI',13,'mono muted','letter-spacing="1"')
+    b+=text(32,686,'SHENZHEN → BEIJING → SHANGHAI → SILICON VALLEY',13,'mono muted','letter-spacing="1"')
     b+=text(568,686,'SCHEMATIC',12,'mono muted','text-anchor="end"')
     (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,"Hi, I'm Heggria. I write code with my AI teammates. Schematic of how a change gets made.",b,p,True))
 
