@@ -8,7 +8,6 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -53,7 +52,10 @@ def writing_lines(raw):
         url = i.findtext('link')
         if not url or not url.startswith('https://heggria.github.io/writing/'):
             raise ValueError('Unexpected writing URL')
-        date = d.astimezone(ZoneInfo('Asia/Shanghai')).date().isoformat()
+        # The blog publishes each post's display date as UTC midnight: Chinese posts dated in
+        # Asia/Shanghai, English posts in America/Los_Angeles. Reading the UTC date keeps the
+        # README in step with whichever rule the blog applied.
+        date = d.astimezone(timezone.utc).date().isoformat()
         rows.append(f"- `{date}` [{md(i.findtext('title') or 'Untitled')}]({url})")
     return '\n'.join(rows)
 

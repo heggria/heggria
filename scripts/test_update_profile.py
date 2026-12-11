@@ -50,7 +50,10 @@ class ProfileRefreshTests(unittest.TestCase):
     def test_unexpected_feed_link_is_rejected(self):
         with self.assertRaises(ValueError): updater.writing_lines(FEED.replace(b'https://heggria.github.io/writing/latest/', b'https://example.com/unrelated/'))
 
-    def test_writing_date_matches_blog_timezone(self):
-        self.assertIn('`2026-08-15`', updater.writing_lines(FEED))
+    def test_writing_date_matches_blog_display_date(self):
+        # Blog RSS dates are the post's display date at 00:00 UTC, whatever language rule produced it.
+        feed = FEED.replace(b'Fri, 14 Aug 2026 16:00:00 GMT', b'Sat, 15 Aug 2026 00:00:00 GMT')
+        self.assertIn('`2026-08-15`', updater.writing_lines(feed))
+        self.assertIn('`2026-08-14`', updater.writing_lines(FEED))
 
 if __name__ == '__main__': unittest.main()
