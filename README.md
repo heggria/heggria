@@ -3,13 +3,11 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Heggria. I write code with my AI teammates. An animated schematic: a change branches, pauses at a check, and can be replayed.">
+  <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Heggria. I write code with AI agents. Each task has its own worktree. CI runs on pull requests, and I decide what ships.">
 </picture>
 
 <p align="center">
-  I'm based in Silicon Valley, CA, and I'm one of the core developers of <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>.<br>
-  These days I write most of my code together with a few AI agents: Claude Code, Codex and Antigravity.<br>
-  They write and review each other's changes. I decide what ships, and fix what they miss.
+  I live in Silicon Valley and work as a core developer at <a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a>. I write code with AI agents.
 </p>
 
 <p align="center">
@@ -24,15 +22,11 @@
 
 ## How I work
 
-I hand most of the coding to agents and keep the decisions for myself. Roughly how it works:
+Each task gets its own Git worktree. I use both Codex and Claude Code, with Codex writing most of the code. I use Antigravity (Gemini) mainly for code review and research.
 
-- Each task gets its own git worktree, so several agents can work at once. They all get the same brief format and write the same report format.
-- Automated checks run first. Then a model from a different vendor reviews the diff, and only reviewed changes get merged, so `main` stays green.
-- Pull requests, CI, reviews, tickets and chat go into one log. Simple rules decide when an agent should pick a task back up.
-- All agents on all my machines share one set of notes. Each note records when it was last checked, when it expires, and which machine it applies to.
-- A Mac mini at home runs my automated deploys, checks and alerts. The agents do most of the upkeep.
+CI runs on pull requests. I decide what ships and take responsibility for it.
 
-<sub>Across 257 cross-vendor reviews on personal repositories, 58% of changes were blocked on the first pass and 83% of findings were real issues fixed before merge (<a href="https://heggria.github.io/writing/cross-vendor-blind-code-review/">full write-up</a>).</sub>
+<sub>On Dec 1, 2026, I <a href="https://heggria.github.io/writing/cross-vendor-blind-code-review/">wrote about an experiment</a> with 257 cross-vendor reviews on my personal repos. Reviewers blocked 58% of changes on the first pass, and 83% of their findings turned out to be real issues.</sub>
 
 ## Selected work
 
@@ -42,9 +36,11 @@ I hand most of the coding to agents and keep the decisions for myself. Roughly h
   </picture>
 
 **OpenDesign · Core developer**<br>
-An open-source, local-first AI design workspace with 110k+ stars on GitHub. I'm one of its core developers.
+An open-source, local-first AI design workspace with 110k+ stars on GitHub.
 
-[Explore OpenDesign ↗](https://github.com/nexu-io/open-design) · [OpenMotion](https://github.com/nexu-io/openmotion) · [OpenGame](https://github.com/nexu-io/opengame)
+[Explore OpenDesign ↗](https://github.com/nexu-io/open-design)
+
+Other open-source projects from the OpenDesign team include [OpenMotion](https://github.com/nexu-io/openmotion) and [OpenGame](https://github.com/nexu-io/opengame).
 
 <br>
 
@@ -53,12 +49,12 @@ An open-source, local-first AI design workspace with 110k+ stars on GitHub. I'm 
     <img src="assets/taskflow-light.svg" width="100%" alt="02 — taskflow. Agent workflows. Make the run inspectable.">
   </picture>
 
-**taskflow · Creator & maintainer**<br>
-Declarative workflows for coding agents. Verify the graph, inspect what happened, replay the trace, and recompute what changed.
+**taskflow · v1.0, no longer maintained**<br>
+I built taskflow to resume interrupted agent runs and rerun only the steps affected by a change.
 
 [Explore the code ↗](https://github.com/heggria/taskflow) · [Read the docs](https://heggria.github.io/taskflow/) · [Try an example](https://github.com/heggria/taskflow/tree/main/examples)
 
-<sub>v1.0 · MIT · [CI](https://github.com/heggria/taskflow/actions/workflows/ci.yml) · [Host support & limits](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json)</sub>
+<sub>MIT · [CI](https://github.com/heggria/taskflow/actions/workflows/ci.yml) · [Host support & limits](https://github.com/heggria/taskflow/blob/main/conformance/workspace/host-support-baseline.json)</sub>
 
 ## Fresh from the workbench
 
@@ -88,14 +84,10 @@ I grew up in Shenzhen, spent a few years in Beijing, then Shanghai, and now call
 
 ## Say hi
 
-If you also work with coding agents, or just want to say hi, reach out on X, send an email, or open an issue.
-
-[X (@heggriabu)](https://x.com/heggriabu) · [Personal site](https://heggria.github.io/) · [Start with an issue](https://github.com/heggria/taskflow/issues) · [Contribution guide](https://github.com/heggria/taskflow/blob/main/CONTRIBUTING.md) · [Email](mailto:bshengtao@gmail.com)
+[X (@heggriabu)](https://x.com/heggriabu) · [Personal site](https://heggria.github.io/) · [Email](mailto:bshengtao@gmail.com)
 
 <details>
-<summary><b>Under the hood: a real run and its limits</b></summary>
-
-The header is an animated schematic. This is a recorded Pi run from my existing profile:
+<summary><b>A taskflow run and its limits</b></summary>
 
 ```text
 ⊗ taskflow self-improve  6/7 · blocked · $0.095
