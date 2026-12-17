@@ -47,17 +47,17 @@ def graph(p, mobile=False):
     b+=f'<path d="M366 160H432" stroke="{p["line"]}" stroke-width="2" stroke-dasharray="4 6"/>'
     b+=f'<path d="M344 188V284Q344 306 322 306H60Q38 306 38 284V191" fill="none" stroke="{p["line"]}" stroke-width="1.5"/>'
     b+=f'<path class="replay" d="M344 188V284Q344 306 322 306H60Q38 306 38 284V191" fill="none" stroke="{p["rose"]}" stroke-width="2.5"/>'
-    for x,y,label in [(38,160,'PLAN'),(195,82,'BUILD'),(195,238,'CHECK')]:
+    for x,y,label in [(38,160,'TASKS'),(195,82,'WORKTREE A'),(195,238,'WORKTREE B')]:
         b+=f'<rect x="{x-23}" y="{y-23}" width="46" height="46" rx="13" fill="{p["panel"]}" stroke="{p["purple"]}" stroke-width="1.5"/>'
         b+=f'<circle class="signal" cx="{x}" cy="{y}" r="6" fill="{p["purple"]}"/>'
         b+=text(x,y-38,label,13,'mono muted','text-anchor="middle"')
     b+=f'<rect x="326" y="142" width="36" height="36" rx="6" transform="rotate(45 344 160)" fill="{p["panel"]}" stroke="{p["amber"]}" stroke-width="2"/>'
     b+=f'<path class="gate" d="M339 151V169M349 151V169" stroke="{p["amber"]}" stroke-width="3"/>'
-    b+=text(344,117,'VERIFY',13,'mono muted','text-anchor="middle"')
+    b+=text(344,117,'CI ON PRs',13,'mono muted','text-anchor="middle"')
     b+=f'<circle cx="446" cy="160" r="14" fill="{p["panel"]}" stroke="{p["line"]}" stroke-width="2"/>'
-    b+=f'<path d="M440 160H452" stroke="{p["muted"]}" stroke-width="2"/>'
-    b+=text(446,201,'HELD',12,'mono muted','text-anchor="middle"')
-    b+=text(188,335,'↶  REPLAY THE TRACE',12,'mono muted','text-anchor="middle"')
+    b+=f'<path d="M440 160L444 164L452 156" fill="none" stroke="{p["muted"]}" stroke-width="2"/>'
+    b+=text(446,201,'I DECIDE',12,'mono muted','text-anchor="middle"')
+    b+=text(188,335,'↶  BACK FOR FIXES',12,'mono muted','text-anchor="middle"')
     return b
 
 for theme,p in PALETTES.items():
@@ -66,24 +66,24 @@ for theme,p in PALETTES.items():
     b+=text(1152,51,'SHENZHEN → BEIJING → SHANGHAI → SILICON VALLEY',12,'mono muted','text-anchor="end" letter-spacing="1"')
     b+=text(46,150,"I'm Heggria.",68,'serif','letter-spacing="-2"')
     b+=text(50,226,'I write code with',40,'serif hi','letter-spacing="-1"')
-    b+=text(50,275,'my AI teammates.',40,'serif hi','letter-spacing="-1"')
-    b+=text(51,325,'Silicon Valley · core developer at OpenDesign',17,'muted')
+    b+=text(50,275,'AI agents.',40,'serif hi','letter-spacing="-1"')
+    b+=text(51,325,'Core developer at OpenDesign · Silicon Valley',17,'muted')
     b+=f'<g transform="translate(654 42)">{graph(p)}</g>'
     b+=f'<path d="M48 400H1152" stroke="{p["line"]}"/>'
     b+=f'<circle cx="55" cy="437" r="4" fill="{p["purple"]}"/>'
-    b+=text(70,442,'THEY WRITE · THEY CHECK EACH OTHER · I MAKE THE CALL',12,'mono muted','letter-spacing="1"')
-    b+=text(1152,442,'HOW A CHANGE GETS MADE · SCHEMATIC',11,'mono muted','text-anchor="end"')
-    (OUT/f'hero-{theme}.svg').write_text(svg(1200,480,"Hi, I'm Heggria. I write code with my AI teammates. A change branches, pauses at a check, and can be replayed.",b,p,True))
+    b+=text(70,442,'I DECIDE WHAT SHIPS.',12,'mono muted','letter-spacing="1"')
+    b+=text(1152,442,'HOW I WORK · SCHEMATIC',11,'mono muted','text-anchor="end"')
+    (OUT/f'hero-{theme}.svg').write_text(svg(1200,480,"Hi, I'm Heggria. I write code with AI agents. Each task has its own worktree. CI runs on pull requests, and I decide what ships.",b,p,True))
     b='<rect x="20" y="235" width="560" height="390" fill="url(#dots)"/>'
     b+=text(32,44,'HI THERE',15,'mono muted','letter-spacing="2"')
     b+=text(28,118,"I'm Heggria.",60,'serif','letter-spacing="-2"')
-    b+=text(32,172,'I write code with my AI teammates.',26,'serif hi','letter-spacing="-.5"')
-    b+=text(32,212,'Silicon Valley · core developer at OpenDesign',18,'muted')
+    b+=text(32,172,'I write code with AI agents.',26,'serif hi','letter-spacing="-.5"')
+    b+=text(32,212,'Core developer at OpenDesign · Silicon Valley',18,'muted')
     b+=f'<g transform="translate(46 253) scale(1.08)">{graph(p,True)}</g>'
     b+=f'<path d="M32 653H568" stroke="{p["line"]}"/>'
     b+=text(32,686,'SHENZHEN → BEIJING → SHANGHAI → SILICON VALLEY',13,'mono muted','letter-spacing="1"')
     b+=text(568,686,'SCHEMATIC',12,'mono muted','text-anchor="end"')
-    (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,"Hi, I'm Heggria. I write code with my AI teammates. Schematic of how a change gets made.",b,p,True))
+    (OUT/f'hero-mobile-{theme}.svg').write_text(svg(600,720,"Hi, I'm Heggria. I write code with AI agents. Schematic of how a change gets made.",b,p,True))
 
     for name,number,label,subtitle in [('opendesign','01','OpenDesign','CORE DEVELOPER'),('taskflow','02','taskflow','AGENT WORKFLOWS')]:
         b=f'<rect x="460" y="0" width="540" height="210" fill="url(#dots)"/>'
