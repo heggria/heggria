@@ -84,7 +84,7 @@ I grew up in Shenzhen, spent a few years in Beijing, then Shanghai, and now call
 
 ## Say hi
 
-[X (@heggriabu)](https://x.com/heggriabu) · [Personal site](https://heggria.github.io/) · [Email](mailto:bshengtao@gmail.com)
+[X (@heggriabu)](https://x.com/heggriabu) · [Personal site](https://heggria.github.io/) · [Email](mailto:hi@heggria.com)
 
 <details>
 <summary><b>A taskflow run and its limits</b></summary>
